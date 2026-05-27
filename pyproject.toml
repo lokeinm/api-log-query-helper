@@ -1,0 +1,3 @@
+[tool.poetry]
+name = "cosmic-anatomy"
+version = "0.1.0"

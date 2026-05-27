@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+# Re‑include the project‑specific directories and files we care about
+!/.gitignore
+!/assets/
+!/outputs/
+!/prompts/
+!/scripts/
+!/templates/
+!/tests/
+!.env.example
+!README.md
+!pyproject.toml
